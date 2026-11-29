@@ -1,9 +1,9 @@
 cask "music-assistant" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.4"
-  sha256 arm:   "b32714630a1028825997e3d937e2ca923d8fe9da100a1e316ebe22008a280423",
-         intel: "99173bd955a988c13b6d06d3d22bb7fd5f547a8b362dd417e9cf4cc7890d927a"
+  version "0.8.0"
+  sha256 arm:   "7ae9749d9793ae54ea5e97a04959eadb18f5845c1ce072b648b1673f6a489d9a",
+         intel: "684a6c2465036dfac6afbf8f1b606f7c4388a78280dea7d0c72ec260c24663ff"
 
   url "https://github.com/music-assistant/desktop-app/releases/download/#{version}/Music.Assistant_#{version}_#{arch}.app.tar.gz"
   name "Music Assistant"
